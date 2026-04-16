@@ -1,4 +1,6 @@
-# One DNS entry per line
-example.com
+# One hostname or IP address per line
+# Each entry must round-trip through forward and reverse verification
+dns.google
 google.com
+8.8.8.8
 nonexistent-subdomain.example.com
