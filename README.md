@@ -10,11 +10,14 @@ This repository contains small verification workflows for DNS resolution and TCP
 - `scripts/check_endpoint_ports.sh`: Checks TCP ports for address,port pairs
 - `scripts/reset_port_check_output.sh`: Clears prior port-check output files
 - `endpoint_ports.csv`: Example address,port input list
+- `scripts/test_all.sh`: Runs the sample DNS and port tests together
 
 ## Requirements
 
 - `bash`
 - `dig` (usually available via `dnsutils` package on Linux)
+- `nc` / `ncat` for TCP port checks
+- `timeout` is used as a fallback if `nc` is not available
 
 ## Run a check
 
@@ -105,3 +108,21 @@ Port checks write:
 - `port_check_output/passed.txt`: Address and port combinations that accepted a TCP connection
 - `port_check_output/failed.txt`: Address and port combinations that failed
 - `port_check_output/summary.csv`: Full per-target status and failure reason
+
+## Run all sample tests
+
+```bash
+chmod +x scripts/test_all.sh
+./scripts/test_all.sh
+```
+
+This runs both sample workflows using temporary output directories under `/tmp` and verifies the expected sample result:
+
+- DNS: 2 pass, 1 fail
+- Port: 2 pass, 1 fail
+
+You can also choose a different temporary base directory:
+
+```bash
+./scripts/test_all.sh -o /tmp/my_test_run
+```
