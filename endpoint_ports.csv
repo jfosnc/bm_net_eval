@@ -1,0 +1,4 @@
+# One address,port pair per line
+example.com,80
+google.com,443
+example.com,65535

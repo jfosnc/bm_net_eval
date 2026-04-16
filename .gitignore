@@ -1,0 +1,8 @@
+# Local Codex workspace marker
+.codex
+
+# Generated DNS check output
+dns_check_output/
+
+# Generated port check output
+port_check_output/

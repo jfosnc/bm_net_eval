@@ -1,0 +1,4 @@
+# One DNS entry per line
+example.com
+google.com
+nonexistent-subdomain.example.com

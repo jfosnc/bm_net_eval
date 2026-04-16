@@ -105,4 +105,3 @@ Port checks write:
 - `port_check_output/passed.txt`: Address and port combinations that accepted a TCP connection
 - `port_check_output/failed.txt`: Address and port combinations that failed
 - `port_check_output/summary.csv`: Full per-target status and failure reason
-# bm_net_eval
